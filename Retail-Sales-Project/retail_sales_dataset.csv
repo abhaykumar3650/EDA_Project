@@ -1,0 +1,501 @@
+Order_ID,Product,Category,Region,Quantity,Price,Sales,Profit,Order_Date
+1,Laptop,Electronics,East,4,1928,7712,654.63,2025-02-22
+2,Football,Sports,West,1,344,344,25.26,2025-04-30
+3,Football,Sports,South,9,3536,31824,3345.03,2025-10-29
+4,Shirt,Clothing,South,7,2887,20209,2414.33,2025-04-21
+5,Shirt,Clothing,North,7,892,6244,872.57,2025-06-26
+6,Tennis Racket,Sports,North,8,4492,35936,2918.24,2025-07-13
+7,Headphones,Electronics,East,10,1675,16750,3787.89,2025-01-24
+8,Sofa,Furniture,North,4,927,3708,537.78,2025-08-21
+9,Jeans,Clothing,East,6,1816,10896,2370.36,2025-12-26
+10,Mobile,Electronics,South,3,3886,11658,1688.82,2025-11-24
+11,Cricket Bat,Sports,East,1,1976,1976,504.77,2025-06-11
+12,Bread,Groceries,North,4,4746,18984,5108.44,2025-06-11
+13,Bed,Furniture,West,8,1270,10160,1180.8,2025-05-07
+14,Tennis Racket,Sports,West,10,3371,33710,4736.23,2025-03-12
+15,Gym Bag,Sports,North,1,998,998,88.03,2025-03-23
+16,Rice,Groceries,West,7,4981,34867,10426.29,2025-09-28
+17,Shirt,Clothing,North,9,2285,20565,4979.81,2025-06-24
+18,Headphones,Electronics,West,3,3816,11448,581.69,2025-05-15
+19,Cricket Bat,Sports,North,5,4258,21290,4305.74,2025-03-20
+20,Jeans,Clothing,North,10,2755,27550,4742.77,2025-02-27
+21,Jacket,Clothing,South,1,2073,2073,558.68,2025-02-10
+22,Tablet,Electronics,North,9,1130,10170,834.94,2025-09-01
+23,Cricket Bat,Sports,East,9,3566,32094,9342.27,2025-10-04
+24,Sofa,Furniture,West,6,3688,22128,6083.07,2025-08-20
+25,Mobile,Electronics,South,2,2869,5738,317.07,2025-10-11
+26,Table,Furniture,North,2,582,1164,124.82,2025-01-17
+27,Shirt,Clothing,South,5,4076,20380,2110.54,2025-03-09
+28,Gym Bag,Sports,South,8,3434,27472,2681.34,2025-02-19
+29,Bread,Groceries,West,7,3925,27475,7307.23,2025-01-28
+30,Laptop,Electronics,West,6,995,5970,669.62,2025-04-08
+31,Gym Bag,Sports,South,7,1603,11221,1342.44,2025-05-08
+32,Tablet,Electronics,North,1,4528,4528,1172.78,2025-02-17
+33,Table,Furniture,West,8,4043,32344,3345.56,2025-07-25
+34,Mobile,Electronics,West,1,3298,3298,383.56,2025-08-21
+35,Shoes,Clothing,West,3,1655,4965,616.54,2025-01-30
+36,Football,Sports,East,1,510,510,99.98,2025-09-15
+37,Cricket Bat,Sports,North,9,756,6804,1788.33,2025-02-05
+38,Football,Sports,South,7,1082,7574,2161.61,2025-10-19
+39,Chair,Furniture,North,7,4881,34167,6536.38,2025-06-11
+40,Jeans,Clothing,East,4,2275,9100,1355.41,2025-12-10
+41,Shoes,Clothing,East,2,176,352,57.93,2025-10-16
+42,Laptop,Electronics,South,9,2272,20448,1699.52,2025-06-28
+43,Mobile,Electronics,East,5,1392,6960,1110.44,2025-10-06
+44,Shirt,Clothing,East,2,1200,2400,278.68,2025-02-24
+45,Cricket Bat,Sports,East,5,1825,9125,2093.3,2025-04-15
+46,Shoes,Clothing,East,1,856,856,178.54,2025-05-22
+47,Laptop,Electronics,East,3,2245,6735,608.81,2025-08-15
+48,Gym Bag,Sports,North,2,716,1432,409.93,2025-12-20
+49,Chair,Furniture,East,10,4626,46260,4025.7,2025-03-07
+50,Headphones,Electronics,East,1,3031,3031,310.74,2025-05-08
+51,Headphones,Electronics,West,10,1366,13660,3844.48,2025-05-02
+52,Table,Furniture,West,1,1569,1569,367.37,2025-06-20
+53,Milk,Groceries,East,3,985,2955,430.35,2025-01-20
+54,Milk,Groceries,South,8,2964,23712,2994.77,2025-04-27
+55,Chair,Furniture,South,7,2789,19523,2335.94,2025-02-05
+56,Jacket,Clothing,West,9,2812,25308,7207.95,2025-03-01
+57,Jeans,Clothing,East,1,988,988,196.75,2025-06-26
+58,Shoes,Clothing,North,7,4823,33761,3292.36,2025-01-23
+59,Rice,Groceries,South,6,3633,21798,1471.22,2025-12-07
+60,Jacket,Clothing,North,5,4254,21270,2708.12,2025-07-29
+61,Shoes,Clothing,East,9,1142,10278,1006.83,2025-12-07
+62,Milk,Groceries,East,7,4588,32116,8299.78,2025-06-05
+63,Jeans,Clothing,West,10,2739,27390,4553.51,2025-08-15
+64,Bed,Furniture,South,2,2424,4848,867.13,2025-11-21
+65,Tennis Racket,Sports,North,4,2642,10568,1121.9,2025-04-12
+66,Chair,Furniture,North,4,3992,15968,3238.61,2025-02-07
+67,Fruits,Groceries,South,7,4149,29043,4353.93,2025-03-17
+68,Laptop,Electronics,West,4,1540,6160,1546.33,2025-12-23
+69,Gym Bag,Sports,North,9,2141,19269,5383.13,2025-03-04
+70,Milk,Groceries,West,9,4678,42102,8372.53,2025-08-15
+71,Gym Bag,Sports,West,3,3988,11964,1944.36,2025-05-07
+72,Shoes,Clothing,South,5,3703,18515,1284.4,2025-05-27
+73,Sofa,Furniture,East,6,4524,27144,1904.0,2025-03-19
+74,Bed,Furniture,South,4,626,2504,384.91,2025-06-19
+75,Gym Bag,Sports,West,1,1794,1794,463.25,2025-07-19
+76,Football,Sports,West,8,148,1184,338.25,2025-06-02
+77,Fruits,Groceries,South,8,1897,15176,1794.32,2025-09-06
+78,Tablet,Electronics,East,7,1452,10164,2643.92,2025-03-07
+79,Football,Sports,West,10,4723,47230,10189.87,2025-02-12
+80,Milk,Groceries,West,3,511,1533,176.35,2025-06-17
+81,Bed,Furniture,East,6,3205,19230,2299.22,2025-08-04
+82,Shirt,Clothing,West,1,4518,4518,284.73,2025-06-29
+83,Chair,Furniture,North,1,2125,2125,212.16,2025-01-11
+84,Cricket Bat,Sports,South,3,3979,11937,2594.68,2025-10-16
+85,Bed,Furniture,East,6,1474,8844,1781.83,2025-02-28
+86,Sofa,Furniture,North,10,310,3100,874.89,2025-10-22
+87,Fruits,Groceries,South,2,4950,9900,2204.27,2025-11-18
+88,Chair,Furniture,East,10,1091,10910,2717.21,2025-10-17
+89,Headphones,Electronics,West,6,664,3984,703.14,2025-06-24
+90,Tablet,Electronics,West,2,3651,7302,2119.02,2025-11-22
+91,Milk,Groceries,West,3,4374,13122,3823.34,2025-05-19
+92,Gym Bag,Sports,West,7,4953,34671,4059.94,2025-05-06
+93,Headphones,Electronics,West,4,3906,15624,3007.03,2025-12-09
+94,Bread,Groceries,North,8,2762,22096,2109.28,2025-04-19
+95,Jacket,Clothing,East,5,4983,24915,5613.25,2025-05-22
+96,Football,Sports,South,2,2077,4154,955.5,2025-09-08
+97,Cricket Bat,Sports,West,8,3771,30168,7488.7,2025-02-17
+98,Jeans,Clothing,West,4,2608,10432,2253.21,2025-07-08
+99,Bread,Groceries,West,9,2809,25281,3487.58,2025-08-21
+100,Jacket,Clothing,East,4,1088,4352,1002.36,2025-06-11
+101,Mobile,Electronics,South,4,4066,16264,1937.45,2025-10-29
+102,Tennis Racket,Sports,North,4,2526,10104,1079.82,2025-04-02
+103,Shirt,Clothing,South,5,472,2360,692.83,2025-10-11
+104,Jeans,Clothing,West,2,200,400,77.41,2025-08-29
+105,Fruits,Groceries,East,3,520,1560,176.47,2025-09-02
+106,Laptop,Electronics,West,8,706,5648,1097.15,2025-12-18
+107,Mobile,Electronics,South,10,2589,25890,1845.83,2025-05-08
+108,Tablet,Electronics,South,9,3216,28944,4707.12,2025-08-15
+109,Shoes,Clothing,East,10,593,5930,1200.28,2025-02-20
+110,Table,Furniture,East,2,1386,2772,304.83,2025-10-10
+111,Mobile,Electronics,North,7,3790,26530,5898.75,2025-08-29
+112,Shirt,Clothing,South,5,2416,12080,2727.02,2025-08-21
+113,Mobile,Electronics,East,10,1720,17200,2688.1,2025-10-06
+114,Table,Furniture,East,3,684,2052,133.19,2025-06-07
+115,Tennis Racket,Sports,West,2,3939,7878,1750.25,2025-12-25
+116,Bread,Groceries,West,8,758,6064,1209.82,2025-08-10
+117,Jacket,Clothing,North,2,1975,3950,1147.39,2025-10-22
+118,Football,Sports,East,10,429,4290,1032.93,2025-03-31
+119,Fruits,Groceries,East,3,4895,14685,2334.49,2025-09-09
+120,Tablet,Electronics,East,7,2830,19810,2580.54,2025-02-23
+121,Sofa,Furniture,West,8,2461,19688,4245.64,2025-07-25
+122,Football,Sports,West,2,2676,5352,605.31,2025-03-01
+123,Rice,Groceries,West,7,544,3808,368.98,2025-07-05
+124,Gym Bag,Sports,West,1,1767,1767,206.32,2025-03-09
+125,Shoes,Clothing,West,2,336,672,197.09,2025-11-08
+126,Table,Furniture,East,9,212,1908,358.82,2025-02-17
+127,Chair,Furniture,West,2,1361,2722,475.24,2025-05-30
+128,Tennis Racket,Sports,West,8,3968,31744,3521.45,2025-10-10
+129,Bed,Furniture,South,10,4263,42630,10085.11,2025-03-11
+130,Headphones,Electronics,West,6,4259,25554,2984.53,2025-01-02
+131,Jacket,Clothing,West,3,3758,11274,2081.69,2025-06-26
+132,Shoes,Clothing,West,6,1645,9870,2913.56,2025-05-03
+133,Gym Bag,Sports,South,7,457,3199,414.41,2025-08-31
+134,Fruits,Groceries,South,8,403,3224,262.95,2025-10-30
+135,Shirt,Clothing,West,2,4408,8816,2447.41,2025-01-08
+136,Bed,Furniture,South,2,3946,7892,1936.55,2025-05-16
+137,Shoes,Clothing,North,6,4471,26826,3889.83,2025-06-12
+138,Rice,Groceries,North,4,2454,9816,2938.48,2025-02-16
+139,Rice,Groceries,North,8,1462,11696,2614.06,2025-01-15
+140,Headphones,Electronics,North,5,3036,15180,2181.52,2025-03-16
+141,Bed,Furniture,South,3,1534,4602,320.95,2025-07-15
+142,Cricket Bat,Sports,West,10,1272,12720,1374.36,2025-11-23
+143,Shoes,Clothing,East,1,3911,3911,1076.71,2025-12-13
+144,Cricket Bat,Sports,North,8,2930,23440,6959.64,2025-06-03
+145,Bread,Groceries,West,5,1731,8655,2595.14,2025-09-05
+146,Mobile,Electronics,West,10,3040,30400,5888.57,2025-12-25
+147,Shirt,Clothing,West,5,166,830,158.93,2025-12-18
+148,Tablet,Electronics,East,4,2986,11944,1251.15,2025-04-08
+149,Tennis Racket,Sports,South,2,422,844,107.38,2025-08-14
+150,Headphones,Electronics,South,2,2517,5034,662.88,2025-08-01
+151,Table,Furniture,South,9,3097,27873,5092.76,2025-05-20
+152,Sofa,Furniture,West,5,2874,14370,3607.71,2025-08-28
+153,Mobile,Electronics,South,7,4665,32655,4618.85,2025-07-22
+154,Headphones,Electronics,North,8,3119,24952,5444.7,2025-12-11
+155,Shoes,Clothing,East,2,2015,4030,676.51,2025-11-14
+156,Tennis Racket,Sports,South,2,3903,7806,2164.97,2025-06-04
+157,Rice,Groceries,South,1,404,404,50.94,2025-09-10
+158,Laptop,Electronics,South,9,1211,10899,1603.91,2025-07-09
+159,Gym Bag,Sports,South,7,911,6377,1647.97,2025-11-12
+160,Bread,Groceries,North,6,1879,11274,1813.38,2025-05-01
+161,Shirt,Clothing,East,9,3038,27342,1780.99,2025-05-22
+162,Chair,Furniture,West,2,1837,3674,773.11,2025-11-02
+163,Laptop,Electronics,East,4,1131,4524,1116.27,2025-04-16
+164,Mobile,Electronics,South,4,2791,11164,2719.46,2025-11-02
+165,Headphones,Electronics,South,3,4525,13575,1529.41,2025-03-31
+166,Laptop,Electronics,South,1,3034,3034,750.9,2025-05-02
+167,Tennis Racket,Sports,North,3,2273,6819,430.28,2025-08-04
+168,Football,Sports,North,8,3772,30176,7378.16,2025-09-20
+169,Football,Sports,West,9,1914,17226,4932.73,2025-01-23
+170,Tennis Racket,Sports,West,1,598,598,179.19,2025-07-25
+171,Rice,Groceries,West,8,702,5616,1543.37,2025-06-14
+172,Cricket Bat,Sports,North,3,2352,7056,1454.1,2025-10-27
+173,Tennis Racket,Sports,West,10,4446,44460,5500.79,2025-09-16
+174,Gym Bag,Sports,North,2,4616,9232,2125.3,2025-04-21
+175,Fruits,Groceries,South,7,2876,20132,5171.0,2025-07-24
+176,Rice,Groceries,East,7,2660,18620,4027.08,2025-07-11
+177,Bed,Furniture,North,2,799,1598,117.15,2025-02-19
+178,Jeans,Clothing,North,10,4700,47000,8949.78,2025-12-10
+179,Tablet,Electronics,East,7,521,3647,1065.29,2025-11-04
+180,Jacket,Clothing,North,10,4256,42560,4391.54,2025-12-03
+181,Milk,Groceries,North,6,4656,27936,3963.85,2025-05-23
+182,Cricket Bat,Sports,West,9,4660,41940,2372.27,2025-12-03
+183,Shirt,Clothing,South,5,2631,13155,3688.46,2025-06-29
+184,Mobile,Electronics,South,10,3383,33830,2280.02,2025-11-21
+185,Laptop,Electronics,South,7,3539,24773,4048.19,2025-03-22
+186,Jacket,Clothing,East,10,4984,49840,3550.56,2025-01-27
+187,Table,Furniture,North,2,2329,4658,748.91,2025-08-06
+188,Fruits,Groceries,West,5,1865,9325,2226.21,2025-02-28
+189,Shoes,Clothing,North,5,4958,24790,4255.41,2025-12-08
+190,Shirt,Clothing,South,7,548,3836,199.17,2025-06-04
+191,Table,Furniture,East,5,2787,13935,1114.75,2025-09-12
+192,Milk,Groceries,South,7,4462,31234,7056.32,2025-09-14
+193,Tennis Racket,Sports,North,7,446,3122,496.57,2025-08-24
+194,Headphones,Electronics,West,10,3413,34130,7760.3,2025-08-02
+195,Shirt,Clothing,West,1,2760,2760,256.59,2025-11-13
+196,Bread,Groceries,North,7,967,6769,750.2,2025-10-29
+197,Rice,Groceries,West,5,2881,14405,1518.19,2025-03-28
+198,Laptop,Electronics,South,6,2976,17856,4139.82,2025-11-27
+199,Table,Furniture,North,3,2196,6588,654.31,2025-11-05
+200,Chair,Furniture,South,8,3900,31200,7444.68,2025-10-24
+201,Bread,Groceries,East,3,3702,11106,744.9,2025-08-15
+202,Jacket,Clothing,North,6,4256,25536,1750.43,2025-08-25
+203,Rice,Groceries,North,6,2451,14706,1017.4,2025-02-16
+204,Gym Bag,Sports,West,10,4640,46400,13389.09,2025-01-22
+205,Milk,Groceries,East,10,3996,39960,7006.66,2025-02-01
+206,Rice,Groceries,East,2,4233,8466,1790.83,2025-01-21
+207,Bed,Furniture,West,9,4382,39438,7984.28,2025-07-06
+208,Jacket,Clothing,West,7,2871,20097,4415.8,2025-01-27
+209,Shirt,Clothing,East,2,4670,9340,2051.02,2025-05-26
+210,Jeans,Clothing,East,2,4873,9746,2104.19,2025-06-29
+211,Shoes,Clothing,South,10,794,7940,1011.52,2025-07-12
+212,Jeans,Clothing,North,7,4265,29855,4193.34,2025-07-05
+213,Jeans,Clothing,South,6,4083,24498,2400.84,2025-03-12
+214,Chair,Furniture,East,2,4258,8516,2066.99,2025-09-27
+215,Headphones,Electronics,South,10,3186,31860,2821.62,2025-04-03
+216,Cricket Bat,Sports,West,1,3465,3465,488.82,2025-05-02
+217,Bread,Groceries,West,4,4474,17896,1964.84,2025-08-29
+218,Sofa,Furniture,West,8,2408,19264,4710.65,2025-09-15
+219,Gym Bag,Sports,South,4,1233,4932,1323.01,2025-01-27
+220,Bread,Groceries,North,9,1121,10089,1223.45,2025-03-24
+221,Shoes,Clothing,South,7,851,5957,1707.3,2025-04-24
+222,Bread,Groceries,North,7,536,3752,559.47,2025-07-11
+223,Bed,Furniture,North,6,1939,11634,663.68,2025-02-20
+224,Jeans,Clothing,South,1,2450,2450,684.41,2025-08-30
+225,Bed,Furniture,West,10,143,1430,395.34,2025-01-10
+226,Jeans,Clothing,South,9,4423,39807,6202.48,2025-05-28
+227,Sofa,Furniture,North,1,2053,2053,318.13,2025-11-15
+228,Rice,Groceries,North,8,4988,39904,7342.87,2025-11-20
+229,Cricket Bat,Sports,South,5,3616,18080,911.07,2025-06-30
+230,Bed,Furniture,South,2,4388,8776,2577.19,2025-02-04
+231,Football,Sports,West,8,456,3648,762.13,2025-07-11
+232,Shirt,Clothing,East,2,2924,5848,644.93,2025-12-03
+233,Headphones,Electronics,South,1,2986,2986,556.9,2025-11-26
+234,Bed,Furniture,West,3,1204,3612,237.58,2025-08-23
+235,Headphones,Electronics,South,1,1734,1734,470.69,2025-06-11
+236,Shoes,Clothing,West,5,399,1995,475.45,2025-04-08
+237,Jacket,Clothing,North,6,2338,14028,1137.93,2025-07-08
+238,Fruits,Groceries,West,7,2877,20139,5909.4,2025-09-12
+239,Bread,Groceries,East,2,3577,7154,498.86,2025-11-05
+240,Sofa,Furniture,East,2,755,1510,199.29,2025-06-01
+241,Shoes,Clothing,West,3,3736,11208,1545.43,2025-01-22
+242,Shoes,Clothing,East,1,714,714,155.51,2025-07-27
+243,Jeans,Clothing,North,3,3689,11067,649.63,2025-02-04
+244,Sofa,Furniture,East,7,4746,33222,1930.08,2025-03-20
+245,Bread,Groceries,East,8,729,5832,1128.38,2025-09-29
+246,Shoes,Clothing,East,5,2144,10720,3110.19,2025-01-14
+247,Bed,Furniture,West,9,1064,9576,1105.49,2025-05-14
+248,Milk,Groceries,East,8,1739,13912,1122.13,2025-02-07
+249,Milk,Groceries,West,2,2718,5436,1179.39,2025-12-30
+250,Headphones,Electronics,East,3,1526,4578,1137.29,2025-09-18
+251,Chair,Furniture,South,3,2039,6117,1514.53,2025-01-14
+252,Jacket,Clothing,West,9,1163,10467,2124.67,2025-02-14
+253,Headphones,Electronics,West,8,4406,35248,5382.33,2025-07-29
+254,Football,Sports,South,6,707,4242,689.3,2025-12-15
+255,Tennis Racket,Sports,South,9,4915,44235,4224.03,2025-03-08
+256,Rice,Groceries,North,9,1353,12177,1534.68,2025-03-24
+257,Jeans,Clothing,East,9,2426,21834,5709.23,2025-05-09
+258,Sofa,Furniture,South,5,4470,22350,1639.53,2025-11-25
+259,Table,Furniture,South,10,2865,28650,7467.12,2025-10-16
+260,Laptop,Electronics,North,1,4824,4824,560.38,2025-04-18
+261,Gym Bag,Sports,North,8,4569,36552,4474.62,2025-06-04
+262,Milk,Groceries,West,5,3815,19075,1301.74,2025-01-31
+263,Bed,Furniture,West,8,3904,31232,3154.61,2025-11-07
+264,Sofa,Furniture,East,6,3366,20196,1670.04,2025-07-09
+265,Football,Sports,East,4,3921,15684,1264.61,2025-08-19
+266,Table,Furniture,North,1,2477,2477,709.28,2025-11-12
+267,Milk,Groceries,South,6,4832,28992,6676.34,2025-04-08
+268,Bed,Furniture,West,8,2627,21016,3663.98,2025-02-16
+269,Fruits,Groceries,South,4,4878,19512,2697.02,2025-01-26
+270,Shoes,Clothing,West,5,4496,22480,1169.96,2025-02-25
+271,Milk,Groceries,East,6,3403,20418,2888.83,2025-07-25
+272,Mobile,Electronics,East,9,2464,22176,1516.46,2025-09-16
+273,Bread,Groceries,North,3,892,2676,397.32,2025-06-23
+274,Tennis Racket,Sports,South,4,4270,17080,2567.92,2025-01-21
+275,Laptop,Electronics,South,6,3980,23880,4294.42,2025-03-18
+276,Cricket Bat,Sports,East,10,2709,27090,2455.05,2025-11-12
+277,Jacket,Clothing,West,10,2555,25550,4310.88,2025-01-09
+278,Jacket,Clothing,North,7,4881,34167,4336.46,2025-12-19
+279,Tablet,Electronics,East,10,4831,48310,5163.65,2025-01-27
+280,Gym Bag,Sports,South,9,3214,28926,2514.94,2025-12-15
+281,Chair,Furniture,North,4,255,1020,163.46,2025-08-03
+282,Bed,Furniture,South,7,4210,29470,7183.11,2025-08-30
+283,Mobile,Electronics,South,9,2762,24858,7445.73,2025-09-02
+284,Gym Bag,Sports,East,3,3865,11595,3223.77,2025-06-25
+285,Tennis Racket,Sports,East,10,4066,40660,3987.37,2025-05-07
+286,Jacket,Clothing,South,5,2467,12335,2790.49,2025-12-20
+287,Bread,Groceries,West,6,4691,28146,7977.28,2025-05-21
+288,Shirt,Clothing,West,7,2927,20489,5914.2,2025-03-16
+289,Shirt,Clothing,East,2,2937,5874,1650.61,2025-12-02
+290,Shoes,Clothing,South,4,4512,18048,2125.75,2025-10-15
+291,Jeans,Clothing,North,10,4907,49070,5388.89,2025-01-26
+292,Cricket Bat,Sports,South,1,920,920,141.06,2025-08-30
+293,Mobile,Electronics,North,9,1393,12537,1902.2,2025-09-01
+294,Milk,Groceries,East,6,2438,14628,3093.45,2025-02-15
+295,Cricket Bat,Sports,North,3,3523,10569,2859.56,2025-04-01
+296,Tablet,Electronics,West,3,2471,7413,1995.47,2025-01-05
+297,Shirt,Clothing,East,5,3822,19110,5680.92,2025-10-06
+298,Gym Bag,Sports,South,9,3934,35406,4185.32,2025-02-27
+299,Jeans,Clothing,West,5,1625,8125,434.86,2025-06-22
+300,Jeans,Clothing,South,10,3421,34210,8783.33,2025-09-21
+301,Shirt,Clothing,West,2,1613,3226,953.03,2025-09-02
+302,Jeans,Clothing,North,5,3242,16210,1764.95,2025-05-17
+303,Jacket,Clothing,North,5,3045,15225,3398.1,2025-02-01
+304,Tablet,Electronics,East,3,3421,10263,2273.44,2025-12-27
+305,Shirt,Clothing,East,6,1909,11454,1200.17,2025-03-10
+306,Milk,Groceries,West,10,3160,31600,4865.18,2025-10-09
+307,Milk,Groceries,South,10,770,7700,1396.6,2025-09-28
+308,Shirt,Clothing,North,1,4586,4586,1264.46,2025-04-14
+309,Cricket Bat,Sports,South,6,4362,26172,4199.56,2025-12-15
+310,Bed,Furniture,North,9,3749,33741,8508.57,2025-08-21
+311,Bed,Furniture,West,10,572,5720,1085.08,2025-12-11
+312,Shirt,Clothing,West,5,124,620,146.6,2025-10-24
+313,Laptop,Electronics,West,6,622,3732,691.51,2025-01-31
+314,Tablet,Electronics,North,5,3449,17245,1638.19,2025-03-11
+315,Bread,Groceries,West,8,3192,25536,3674.92,2025-12-16
+316,Cricket Bat,Sports,East,2,1562,3124,931.61,2025-07-21
+317,Cricket Bat,Sports,South,1,286,286,84.26,2025-08-26
+318,Gym Bag,Sports,West,4,2127,8508,1405.15,2025-03-21
+319,Jeans,Clothing,North,1,3534,3534,719.98,2025-01-09
+320,Table,Furniture,North,2,4965,9930,579.85,2025-11-03
+321,Mobile,Electronics,North,7,3695,25865,2808.55,2025-04-22
+322,Mobile,Electronics,East,4,4819,19276,2500.6,2025-11-03
+323,Jeans,Clothing,East,3,4370,13110,1379.97,2025-06-03
+324,Shirt,Clothing,South,7,4653,32571,5664.27,2025-06-26
+325,Bread,Groceries,West,7,1322,9254,1156.49,2025-04-05
+326,Gym Bag,Sports,South,4,2563,10252,2710.48,2025-03-15
+327,Rice,Groceries,West,7,4665,32655,5959.47,2025-07-18
+328,Sofa,Furniture,South,6,747,4482,1257.45,2025-07-09
+329,Mobile,Electronics,North,5,3189,15945,3482.67,2025-11-05
+330,Laptop,Electronics,South,10,4678,46780,4877.01,2025-04-17
+331,Jacket,Clothing,North,4,1656,6624,1924.4,2025-03-02
+332,Milk,Groceries,South,7,2060,14420,2711.25,2025-05-25
+333,Fruits,Groceries,East,5,2242,11210,1568.4,2025-09-12
+334,Rice,Groceries,West,6,1764,10584,1510.09,2025-07-31
+335,Mobile,Electronics,South,1,2236,2236,421.1,2025-10-27
+336,Gym Bag,Sports,East,3,1707,5121,678.36,2025-07-14
+337,Cricket Bat,Sports,West,9,2865,25785,2948.04,2025-09-08
+338,Fruits,Groceries,South,6,1486,8916,757.77,2025-10-07
+339,Milk,Groceries,North,9,377,3393,881.39,2025-02-08
+340,Laptop,Electronics,West,3,1995,5985,400.95,2025-03-19
+341,Mobile,Electronics,West,6,595,3570,729.92,2025-12-08
+342,Gym Bag,Sports,West,1,154,154,28.19,2025-07-30
+343,Laptop,Electronics,East,9,2448,22032,1196.02,2025-12-24
+344,Milk,Groceries,North,2,4395,8790,766.7,2025-04-09
+345,Tennis Racket,Sports,East,5,3351,16755,1168.74,2025-07-27
+346,Milk,Groceries,South,5,760,3800,811.05,2025-11-29
+347,Laptop,Electronics,West,7,3189,22323,4200.64,2025-01-29
+348,Mobile,Electronics,North,8,3654,29232,6174.58,2025-06-19
+349,Football,Sports,North,4,1831,7324,2016.43,2025-12-21
+350,Gym Bag,Sports,East,1,709,709,156.76,2025-05-24
+351,Football,Sports,South,6,228,1368,397.22,2025-10-28
+352,Bed,Furniture,North,5,1430,7150,1365.58,2025-10-18
+353,Bread,Groceries,West,3,742,2226,389.99,2025-06-27
+354,Laptop,Electronics,West,4,722,2888,390.31,2025-11-11
+355,Gym Bag,Sports,East,1,2339,2339,575.13,2025-08-19
+356,Milk,Groceries,East,9,3175,28575,4513.76,2025-12-15
+357,Gym Bag,Sports,North,10,2519,25190,6285.25,2026-01-01
+358,Laptop,Electronics,East,3,3212,9636,2196.23,2025-11-21
+359,Bed,Furniture,East,6,972,5832,425.04,2025-06-07
+360,Bread,Groceries,East,2,1185,2370,170.22,2025-08-09
+361,Fruits,Groceries,North,1,834,834,115.49,2025-02-17
+362,Tennis Racket,Sports,West,1,2490,2490,382.1,2025-02-13
+363,Cricket Bat,Sports,South,7,1488,10416,882.34,2025-06-04
+364,Shoes,Clothing,South,2,1469,2938,466.17,2025-08-04
+365,Shoes,Clothing,North,6,2161,12966,3709.0,2025-11-17
+366,Milk,Groceries,West,2,1209,2418,305.07,2025-07-22
+367,Shoes,Clothing,East,8,2842,22736,3584.42,2025-11-30
+368,Cricket Bat,Sports,East,6,1745,10470,1777.31,2025-04-01
+369,Bread,Groceries,East,8,4817,38536,9460.34,2025-06-16
+370,Bread,Groceries,West,6,1032,6192,1752.44,2025-04-13
+371,Cricket Bat,Sports,North,8,1817,14536,2320.15,2025-05-30
+372,Tablet,Electronics,West,3,2580,7740,855.31,2025-12-04
+373,Bed,Furniture,West,2,3778,7556,2249.23,2025-09-03
+374,Gym Bag,Sports,West,9,401,3609,893.88,2025-07-04
+375,Football,Sports,North,4,3008,12032,1101.95,2025-11-10
+376,Tablet,Electronics,East,7,967,6769,356.3,2025-05-13
+377,Table,Furniture,West,6,3304,19824,3286.14,2025-12-14
+378,Cricket Bat,Sports,East,1,4054,4054,308.66,2025-08-01
+379,Laptop,Electronics,South,6,2655,15930,2162.76,2025-04-16
+380,Gym Bag,Sports,East,8,899,7192,1147.42,2025-12-23
+381,Bread,Groceries,North,5,466,2330,588.43,2025-02-28
+382,Headphones,Electronics,North,3,2098,6294,1126.62,2025-10-10
+383,Sofa,Furniture,West,8,1999,15992,3989.03,2025-11-19
+384,Table,Furniture,West,7,339,2373,556.11,2025-04-12
+385,Fruits,Groceries,West,1,1859,1859,188.59,2025-12-27
+386,Laptop,Electronics,South,6,2770,16620,1649.84,2025-02-28
+387,Shoes,Clothing,East,10,3283,32830,6658.81,2025-10-28
+388,Headphones,Electronics,East,8,1513,12104,3067.57,2025-12-28
+389,Shirt,Clothing,South,6,1065,6390,700.62,2025-03-01
+390,Sofa,Furniture,South,9,3282,29538,4565.39,2025-03-12
+391,Gym Bag,Sports,West,3,4086,12258,2560.39,2025-12-22
+392,Table,Furniture,West,5,1249,6245,604.36,2025-08-19
+393,Football,Sports,East,1,4069,4069,342.34,2025-07-16
+394,Gym Bag,Sports,West,8,3504,28032,6378.28,2025-08-16
+395,Milk,Groceries,North,10,352,3520,876.38,2025-04-23
+396,Shirt,Clothing,East,4,4504,18016,2200.97,2025-08-23
+397,Gym Bag,Sports,North,10,1035,10350,1210.66,2025-10-06
+398,Shirt,Clothing,West,9,1890,17010,5059.52,2025-02-22
+399,Sofa,Furniture,North,8,2252,18016,2470.79,2025-02-14
+400,Rice,Groceries,South,4,4916,19664,4370.98,2025-12-30
+401,Gym Bag,Sports,South,10,1240,12400,3053.03,2025-04-16
+402,Headphones,Electronics,East,10,4513,45130,4156.22,2025-12-27
+403,Jacket,Clothing,East,9,880,7920,664.47,2025-07-30
+404,Headphones,Electronics,South,3,2145,6435,557.02,2025-06-14
+405,Bed,Furniture,West,3,4830,14490,3015.38,2025-11-18
+406,Fruits,Groceries,West,2,862,1724,259.83,2025-05-23
+407,Shoes,Clothing,West,6,4867,29202,1478.15,2025-02-17
+408,Bread,Groceries,North,9,3358,30222,3156.91,2025-08-08
+409,Bed,Furniture,East,6,2423,14538,1954.47,2025-10-23
+410,Bed,Furniture,East,1,476,476,35.65,2025-08-24
+411,Laptop,Electronics,South,8,3839,30712,1540.79,2025-08-08
+412,Table,Furniture,East,3,2344,7032,515.69,2025-07-04
+413,Shirt,Clothing,East,3,524,1572,234.36,2025-06-06
+414,Bed,Furniture,North,2,108,216,22.32,2025-02-09
+415,Table,Furniture,West,1,166,166,37.17,2025-03-03
+416,Milk,Groceries,West,2,1975,3950,575.78,2025-02-22
+417,Headphones,Electronics,East,5,1223,6115,890.83,2025-03-10
+418,Chair,Furniture,North,10,1444,14440,2310.76,2025-04-20
+419,Bed,Furniture,West,4,810,3240,888.24,2025-03-13
+420,Tablet,Electronics,East,7,2676,18732,4641.21,2025-05-07
+421,Shirt,Clothing,South,9,2434,21906,5361.33,2025-12-20
+422,Headphones,Electronics,South,9,4274,38466,3737.42,2025-07-20
+423,Shirt,Clothing,South,8,3261,26088,2039.71,2025-09-13
+424,Football,Sports,North,6,2692,16152,1340.55,2025-10-19
+425,Bread,Groceries,South,8,697,5576,302.07,2025-02-04
+426,Headphones,Electronics,South,1,595,595,170.87,2025-07-23
+427,Tennis Racket,Sports,West,7,3395,23765,1677.97,2025-10-02
+428,Cricket Bat,Sports,East,2,2638,5276,368.03,2025-04-15
+429,Sofa,Furniture,West,10,641,6410,817.55,2025-08-12
+430,Chair,Furniture,South,2,3659,7318,578.1,2025-11-10
+431,Football,Sports,East,3,1078,3234,171.94,2025-03-12
+432,Mobile,Electronics,West,6,4384,26304,4716.46,2025-05-13
+433,Sofa,Furniture,South,5,1067,5335,1295.65,2025-01-16
+434,Shoes,Clothing,East,9,623,5607,648.94,2025-10-23
+435,Tablet,Electronics,West,9,3050,27450,1752.95,2025-10-18
+436,Sofa,Furniture,South,5,942,4710,1288.5,2025-12-12
+437,Mobile,Electronics,North,1,200,200,22.23,2025-08-30
+438,Shoes,Clothing,South,3,389,1167,219.65,2026-01-01
+439,Milk,Groceries,East,4,3509,14036,3915.53,2025-06-13
+440,Shirt,Clothing,East,2,4212,8424,1839.22,2025-01-27
+441,Table,Furniture,North,7,664,4648,1251.46,2025-05-25
+442,Jacket,Clothing,North,9,3841,34569,1797.32,2025-04-13
+443,Jacket,Clothing,South,8,3116,24928,4933.82,2025-09-10
+444,Table,Furniture,South,1,3459,3459,193.63,2025-10-05
+445,Shirt,Clothing,East,1,3182,3182,834.48,2025-06-07
+446,Mobile,Electronics,South,7,4130,28910,8392.47,2025-03-14
+447,Shirt,Clothing,North,4,4357,17428,2671.09,2025-07-10
+448,Rice,Groceries,North,9,1193,10737,2247.3,2025-07-21
+449,Laptop,Electronics,West,3,2039,6117,751.9,2025-06-11
+450,Bread,Groceries,East,8,2327,18616,2018.03,2025-04-14
+451,Chair,Furniture,South,2,1446,2892,469.64,2025-06-10
+452,Rice,Groceries,East,4,3802,15208,1932.59,2025-05-16
+453,Laptop,Electronics,South,5,430,2150,223.07,2025-06-17
+454,Chair,Furniture,South,6,3346,20076,3580.85,2025-12-13
+455,Jacket,Clothing,South,1,3412,3412,899.57,2025-10-12
+456,Cricket Bat,Sports,North,8,934,7472,1875.28,2025-03-13
+457,Laptop,Electronics,North,4,1170,4680,465.82,2025-07-25
+458,Shirt,Clothing,East,2,278,556,166.41,2025-04-12
+459,Milk,Groceries,North,6,1103,6618,401.54,2025-08-25
+460,Mobile,Electronics,West,7,4164,29148,1672.24,2025-12-16
+461,Milk,Groceries,East,4,1633,6532,775.65,2025-08-17
+462,Chair,Furniture,South,5,4186,20930,3202.25,2025-10-09
+463,Rice,Groceries,North,5,3237,16185,1364.54,2025-04-13
+464,Cricket Bat,Sports,North,7,3041,21287,3617.11,2025-09-06
+465,Jacket,Clothing,West,5,1573,7865,444.5,2025-11-02
+466,Chair,Furniture,East,1,3964,3964,722.87,2025-10-27
+467,Table,Furniture,North,4,2075,8300,968.04,2025-01-29
+468,Bed,Furniture,East,3,1542,4626,504.87,2025-06-12
+469,Shirt,Clothing,East,10,4717,47170,4034.24,2025-04-07
+470,Bread,Groceries,South,8,410,3280,238.01,2025-04-30
+471,Cricket Bat,Sports,North,9,4015,36135,1812.92,2025-11-11
+472,Table,Furniture,East,3,2750,8250,535.33,2025-03-17
+473,Cricket Bat,Sports,North,9,3089,27801,8066.17,2025-07-11
+474,Rice,Groceries,East,5,2742,13710,1153.19,2025-03-22
+475,Fruits,Groceries,East,3,4703,14109,3151.81,2025-11-11
+476,Jeans,Clothing,South,7,2613,18291,4270.93,2025-05-31
+477,Table,Furniture,North,10,3307,33070,8687.13,2025-10-18
+478,Mobile,Electronics,East,10,1909,19090,4007.21,2025-02-23
+479,Milk,Groceries,East,2,2049,4098,560.21,2025-06-13
+480,Chair,Furniture,East,8,193,1544,179.57,2025-05-08
+481,Headphones,Electronics,East,2,110,220,13.65,2025-08-13
+482,Milk,Groceries,West,8,3202,25616,3530.08,2025-07-12
+483,Tablet,Electronics,South,3,3796,11388,779.25,2025-01-18
+484,Shirt,Clothing,East,5,957,4785,328.01,2025-03-29
+485,Milk,Groceries,North,9,862,7758,1043.36,2025-11-11
+486,Rice,Groceries,West,3,3656,10968,979.18,2025-02-21
+487,Jeans,Clothing,South,7,4639,32473,7485.34,2025-10-04
+488,Jacket,Clothing,East,4,885,3540,220.93,2025-10-20
+489,Gym Bag,Sports,South,1,3055,3055,155.66,2025-02-14
+490,Shoes,Clothing,South,2,310,620,63.08,2025-11-23
+491,Shirt,Clothing,West,2,2626,5252,1293.14,2025-08-30
+492,Bread,Groceries,North,9,3274,29466,2835.23,2025-07-15
+493,Jeans,Clothing,West,1,2256,2256,360.81,2025-05-15
+494,Sofa,Furniture,North,3,892,2676,191.14,2025-06-26
+495,Gym Bag,Sports,South,9,599,5391,1402.73,2025-09-25
+496,Fruits,Groceries,South,8,2548,20384,1421.55,2026-01-01
+497,Mobile,Electronics,North,8,1516,12128,3483.95,2025-03-27
+498,Table,Furniture,South,1,3568,3568,248.3,2025-12-16
+499,Milk,Groceries,South,10,2212,22120,2874.21,2025-02-04
+500,Tablet,Electronics,West,9,2771,24939,6587.79,2025-09-24
